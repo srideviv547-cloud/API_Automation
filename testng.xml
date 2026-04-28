@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Employee API Test Suite" parallel="false" verbose="2">
+
+    <!-- Listeners -->
+    <listeners>
+        <listener class-name="org.testng.reporters.TestHTMLReporter"/>
+    </listeners>
+
+    <test name="Employee API Tests">
+        <classes>
+
+            <class name="org.restassured.tests.MainTest"/>
+       <class name="org.restassured.tests.EmployeeAPIAdvancedTest"/>
+          </classes>
+      </test>
+
+  </suite>
