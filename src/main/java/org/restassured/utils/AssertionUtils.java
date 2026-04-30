@@ -30,7 +30,11 @@ public class AssertionUtils {
         }
         assert status >= 200 && status < 300 :
                 "Expected successful status code (2xx) but got: " + status;
-    }
+
+
+    assert status >= 200 && status < 401 :
+            "Expected successful status code (2xx) but got: " + status;
+}
 
     /**
      * Check if response has rate limiting error (429)
